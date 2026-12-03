@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CODAINI | Soluciones de Software e Inteligencia Artificial</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <!-- Barra superior corporativa -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="/" class="brand">
+                <span class="brand-badge" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="2" />
+                        <path d="M15.5 9.2C14.6 8.3 13.4 7.8 12 7.8C9.6 7.8 7.8 9.6 7.8 12C7.8 14.4 9.6 16.2 12 16.2C13.4 16.2 14.6 15.7 15.5 14.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </span>
+                <div>
+                    <strong>CODAINI</strong>
+                    <small>Ingeniería de Software &amp; IA Empresarial</small>
+                </div>
+            </a>
+            <nav class="nav-links">
+                <a href="#servicios">Capacidades</a>
+                <a href="#arquitectura">Arquitectura IA</a>
+                <a href="#soporte">Soporte TI</a>
+                <a href="/chat" class="nav-chat-link">Espacio IA ↗</a>
+                <button type="button" id="openWidgetBtn" class="btn-nav">
+                    Asistente Flotante
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero corporativa -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <span class="pill">Microsoft Foundry • Multiagente • SQLite en Tiempo Real</span>
+                <h1>Plataforma Inteligente de Gestión Operativa y Soporte Técnico CODAINI</h1>
+                <p>
+                    Centraliza el análisis de proyectos activos, consulta indicadores operativos en vivo desde
+                    nuestra base de datos SQLite corporativa y resuelve incidencias de infraestructura con agentes
+                    especializados conectados a Microsoft Foundry.
+                </p>
+                <div class="hero-actions">
+                    <a href="/chat" class="btn-primary-link">
+                        Abrir espacio conversacional tipo Gemini ↗
+                    </a>
+                    <button type="button" class="btn-outline" onclick="abrirWidgetAgente('agente1')">
+                        Probar Portafolio &amp; BD
+                    </button>
+                    <button type="button" class="btn-outline" onclick="abrirWidgetAgente('agente2')">
+                        Probar Soporte TI
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="hero-card-header">
+                    <span class="badge-live">● Operación en Vivo</span>
+                    <h3>Ecosistema Empresarial CODAINI</h3>
+                </div>
+                <div class="stats">
+                    <div class="stat-box">
+                        <strong>25</strong>
+                        <span>Proyectos activos en SQLite</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>2</strong>
+                        <span>Agentes Foundry especializados</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>100%</strong>
+                        <span>Trazabilidad de historial</span>
+                    </div>
+                </div>
+                <ul class="hero-highlights">
+                    <li>Memoria conversacional persistente e independiente por agente.</li>
+                    <li>Lectura en vivo de <code>codaini_operaciones.db</code> en modo solo lectura.</li>
+                    <li>Espacio de trabajo completo con historial sincronizado.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarjetas de capacidades -->
+    <section id="servicios" class="container section">
+        <div class="section-header">
+            <span class="section-eyebrow">Soluciones CODAINI</span>
+            <h2>Áreas Especializadas de Atención Inteligente</h2>
+            <p>Selecciona un área para iniciar una consulta en el asistente flotante o abre la experiencia completa tipo Gemini.</p>
+        </div>
+
+        <div class="cards-grid">
+            <article class="card">
+                <span class="card-tag">Agente 1 • Portafolio &amp; BD</span>
+                <h3>Portafolio y Proyectos Activos</h3>
+                <p>
+                    Consulta documentación oficial del portafolio de CODAINI y verifica en tiempo real el estado,
+                    horas consumidas, horas presupuestadas, líder asignado y fecha de entrega de los 25 proyectos
+                    (PRJ-201 al PRJ-225).
+                </p>
+                <div class="card-actions">
+                    <button type="button" class="btn-link" onclick="abrirWidgetAgente('agente1')">
+                        Consultar en widget →
+                    </button>
+                    <a href="/chat?agent=agente1" class="btn-link-muted">Abrir en /chat ↗</a>
+                </div>
+            </article>
+
+            <article id="soporte" class="card">
+                <span class="card-tag">Agente 2 • Soporte TI</span>
+                <h3>Soporte Técnico e Infraestructura</h3>
+                <p>
+                    Diagnóstico guiado de servidores, bases de datos SQL Server / MySQL / SQLite, APIs REST,
+                    errores de CORS, compilación Vite y protocolos de escalamiento de incidencias operativas.
+                </p>
+                <div class="card-actions">
+                    <button type="button" class="btn-link" onclick="abrirWidgetAgente('agente2')">
+                        Consultar en widget →
+                    </button>
+                    <a href="/chat?agent=agente2" class="btn-link-muted">Abrir en /chat ↗</a>
+                </div>
+            </article>
+
+            <article id="arquitectura" class="card">
+                <span class="card-tag">Reto 01 &amp; Reto 02 • Arquitectura</span>
+                <h3>Memoria Sincronizada y Datos en Vivo</h3>
+                <p>
+                    Cada conversación mantiene su propio <code>conversation_id</code> en Microsoft Foundry y se
+                    sincroniza en SQLite para reanudarse desde la vista completa o exportarse en formato texto.
+                </p>
+                <div class="card-actions">
+                    <a href="/chat" class="btn-link">Ir al espacio completo ↗</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <span>© 2026 CODAINI • Plataforma Empresarial con Microsoft Foundry</span>
+            <a href="/chat">Abrir espacio conversacional tipo Gemini ↗</a>
+        </div>
+    </footer>
+
+    <!-- Widget Flotante Abajo a la Derecha -->
+    <aside id="chatWidget" class="chat-widget" aria-label="Asistente Virtual CODAINI">
+        <div id="resizeHandle" class="resize-handle" title="Arrastra para redimensionar"></div>
+
+        <div class="chat-header">
+            <div class="chat-title">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>Asistente Virtual CODAINI</strong>
+                    <small>En línea • Microsoft Foundry</small>
+                </div>
+            </div>
+            <div class="chat-controls">
+                <button type="button" id="toggleChatBtn" class="btn-min" title="Minimizar / Expandir">—</button>
+            </div>
+        </div>
+
+        <div class="chat-body">
+            <div class="chat-toolbar">
+                <select id="widgetAgentSelect" aria-label="Seleccionar agente">
+                    <option value="agente1">Agente 1: Portafolio &amp; BD</option>
+                    <option value="agente2">Agente 2: Soporte TI</option>
+                </select>
+                <button type="button" id="widgetNewChatBtn" class="btn-toolbar">
+                    Nueva consulta
+                </button>
+                <a href="/chat" class="btn-toolbar-link">Vista completa ↗</a>
+            </div>
+
+            <div id="widgetMessages" class="widget-messages" aria-live="polite"></div>
+
+            <form id="widgetChatForm" class="widget-form">
+                <input
+                    id="widgetMessageInput"
+                    type="text"
+                    placeholder="Escribe tu consulta para CODAINI..."
+                    required
+                    autocomplete="off"
+                >
+                <button type="submit" id="widgetSendBtn">Enviar</button>
+            </form>
+        </div>
+    </aside>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
